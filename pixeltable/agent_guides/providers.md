@@ -6,9 +6,9 @@ Calling model providers in computed columns: keys, request options, replies, emb
 
 The provider modules under `pixeltable.functions` are `anthropic`, `bedrock`, `bfl`, `deepseek`, `fabric`, `fal`,
 `fireworks`, `gemini`, `groq`, `huggingface`, `jina`, `llama_cpp`, `mistralai`, `nebius`, `ollama`, `openai`,
-`openllm`, `openrouter`, `parallel`, `replicate`, `runwayml`, `together`, `twelvelabs`, `vllm`, `vlmrun`,
-`vlmrun_gateway`, `voyageai`, `whisper`, `whisperx` and `yolox`. A module's functions need the provider's SDK
-package; importing the module does not.
+`openllm`, `openrouter`, `parallel`, `replicate`, `runwayml`, `specstream`, `together`, `twelvelabs`, `vllm`,
+`vlmrun`, `vlmrun_gateway`, `voyageai`, `whisper`, `whisperx` and `yolox`. A module's functions need the provider's
+SDK package; importing the module does not.
 
 - Pixeltable reads a provider's key from an environment variable or from `$PIXELTABLE_HOME/config.toml`:
   `OPENAI_API_KEY` or `api_key` in the `[openai]` section, `ANTHROPIC_API_KEY` or `api_key` in the `[anthropic]`

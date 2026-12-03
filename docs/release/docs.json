@@ -129,6 +129,7 @@
                       "sdk/latest/parallel",
                       "sdk/latest/replicate",
                       "sdk/latest/runwayml",
+                      "sdk/latest/specstream",
                       "sdk/latest/together",
                       "sdk/latest/twelvelabs",
                       "sdk/latest/vllm",

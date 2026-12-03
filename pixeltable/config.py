@@ -1123,6 +1123,7 @@ KNOWN_CONFIG_OPTIONS: dict[str, dict[str, Any]] = {
     'parallel': {'api_key': 'Parallel API key', 'rate_limit': 'Rate limit for Parallel API requests'},
     'replicate': {'api_token': 'Replicate API token'},
     'runwayml': {'api_secret': 'RunwayML API secret'},
+    'specstream': {'api_key': 'SpecStream API key', 'rate_limit': 'Rate limit for SpecStream API requests'},
     'together': {
         'api_key': 'Together API key',
         'rate_limits': 'Per-model category rate limits for Together API requests',
